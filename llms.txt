@@ -1,0 +1,24 @@
+# QuiTiT
+
+> QuiTiT is a strict 21-day habit-breaking challenge app for Android (iPhone planned). One habit, one task at a time, written proof for every task, and honest relapse recovery. Offline-first: no account, no ads, no tracking of personal entries.
+
+## What it does
+- Choose one habit: social media, nicotine, alcohol/substance use, gambling, pornography, junk food, overtrading, procrastination, or a custom habit.
+- Daily habit-specific tasks built on access barriers, trigger awareness, replacement actions and accountability.
+- A task only counts after a written proof note (self-reported).
+- Missed days add "discipline debt" tasks; a recorded slip starts same-day recovery tasks.
+- A real 10-minute urge drill, daily reflections, streaks and a 21-day progress wall.
+
+## Pricing
+- Free download. Days 1-3 are fully free.
+- One single in-app purchase unlocks days 4-21 permanently. No subscription.
+
+## Safety
+QuiTiT is a behaviour-change tool, not medical treatment, addiction therapy or crisis care. It never uses starvation, injury, sleep deprivation or humiliation as punishment. People with dependence or dangerous withdrawal risk should get qualified professional help.
+
+## Links
+- Home: https://akshey2603.github.io/quitit-site/
+- Google Play: https://play.google.com/store/apps/details?id=com.akshaymane.quitforge
+- Privacy policy: https://akshey2603.github.io/quitit-site/privacy-policy.html
+- Terms: https://akshey2603.github.io/quitit-site/terms.html
+- Support: okquitit@gmail.com
