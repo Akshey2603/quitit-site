@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akshey2603.github.io/quitit-site/sitemap.xml
